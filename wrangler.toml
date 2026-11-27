@@ -1,0 +1,14 @@
+name = "study-helper-bot"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+BOT_USERNAME = "ReshebnikCloudBot"
+ADMIN_ID = "5151757168"
+
+[ai]
+binding = "AI"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "ВСТАВЬ_ID_KV"
